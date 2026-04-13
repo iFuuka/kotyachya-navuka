@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Котячья Навука - Институт Мурчалогии и Котофизики</title>
+  <meta name="description" content="Котячья Навука - ведущий научный институт по изучению мурчания, коробок и лазерных указок">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐱</text></svg>">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🐱</div>
+        <span>Котячья Навука</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Главная</a></li>
+        <li><a href="research.html">Исследованьки</a></li>
+        <li><a href="team.html">Команда</a></li>
+        <li><a href="donate.html" class="btn btn-gradient" style="padding: 8px 22px; font-size: 0.9rem;">Поддержать 🐾</a></li>
+      </ul>
+      <button class="nav-burger" onclick="toggleMobileNav()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav-close" onclick="toggleMobileNav()">&times;</button>
+    <a href="index.html">🏠 Главная</a>
+    <a href="research.html">🔬 Исследованьки</a>
+    <a href="team.html">🐾 Команда</a>
+    <a href="donate.html">💝 Поддержать</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="floating-paw">🐾</div>
+    <div class="floating-paw">🐾</div>
+    <div class="floating-paw">🐾</div>
+    <div class="floating-paw">🐾</div>
+    <div class="floating-paw">🐾</div>
+
+    <div class="hero-content container">
+      <div class="hero-badge" data-aos="fade-down">🏛️ Институт основан в 2024 году</div>
+      <h1 data-aos="fade-up">
+        Котячья<br>
+        <span class="highlight">Навука</span>
+      </h1>
+      <p data-aos="fade-up" data-aos-delay="100">
+        Ведущий мировой институт по изучению мурчалогии, котофизики,
+        коробковедения и других важнейших котячьих наук
+      </p>
+      <div class="hero-buttons" data-aos="fade-up" data-aos-delay="200">
+        <a href="research.html" class="btn btn-primary">Наши исследованьки 🔬</a>
+        <a href="team.html" class="btn btn-secondary">Знакомьтесь с командой</a>
+      </div>
+    </div>
+
+    <div class="hero-paws">
+      <svg viewBox="0 0 1440 80" fill="none" preserveAspectRatio="none">
+        <path d="M0,64 C360,20 720,80 1080,40 C1260,20 1380,50 1440,35 L1440,80 L0,80 Z" fill="var(--cream)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Ticker -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>🐾 Мурчалогия</span>
+      <span>🧬 Котогенетика</span>
+      <span>🔬 Шерстоведение</span>
+      <span>📦 Коробковедение</span>
+      <span>🧲 Котофизика</span>
+      <span>🌡️ Мурчатермодинамика</span>
+      <span>🎯 Лазероведение</span>
+      <span>🐟 Вкусняшкология</span>
+      <span>🐾 Мурчалогия</span>
+      <span>🧬 Котогенетика</span>
+      <span>🔬 Шерстоведение</span>
+      <span>📦 Коробковедение</span>
+      <span>🧲 Котофизика</span>
+      <span>🌡️ Мурчатермодинамика</span>
+      <span>🎯 Лазероведение</span>
+      <span>🐟 Вкусняшкология</span>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag" data-aos="fade-up">🏛️ О нашем институте</div>
+        <h2 data-aos="fade-up" data-aos-delay="100">Серьёзная навука<br>с мурчащим сердцем</h2>
+        <p data-aos="fade-up" data-aos-delay="200">
+          Мы исследуем самые важные вопросы современности: почему коты мурчат,
+          помещаются ли они в любую коробку и как работает лазерная указка
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card" data-aos="fade-up">
+          <div class="card-icon">🔬</div>
+          <h3>Мурчалогия</h3>
+          <p>Комплексное изучение мурчания и его терапевтического влияния на хозяев.
+             Доказано: мурчание снижает стресс на 147%!</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon">📦</div>
+          <h3>Коробковедение</h3>
+          <p>Исследование феномена помещения кота в любой контейнер, вне зависимости
+             от его объёма. Жидкость? Газ? Кот!</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon">🎯</div>
+          <h3>Лазероведение</h3>
+          <p>Изучение гипнотического влияния красной точки на кошачий мозг.
+             Красная точка неуловима? Наши коты не согласны!</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon">🧬</div>
+          <h3>Котогенетика</h3>
+          <p>Расшифровка генома кота: почему рыжие коты самые наглые, а чёрные -
+             самые загадочные? Геном знает ответ!</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon">🐟</div>
+          <h3>Вкусняшкология</h3>
+          <p>Научный подход к котячьему питанию. Результат: все корма одинаковы,
+             кроме того что в миске соседа - он лучше.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-icon">🧲</div>
+          <h3>Котофизика</h3>
+          <p>Изучение аномальных физических свойств котов: одновременное нахождение
+             в двух местах и парение над клавиатурой.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item" data-aos="zoom-in">
+          <span class="stat-number bounce">1,247</span>
+          <span class="stat-label">Исследованьков проведено</span>
+        </div>
+        <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+          <span class="stat-number bounce">42</span>
+          <span class="stat-label">Котоучёных в штате</span>
+        </div>
+        <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+          <span class="stat-number bounce">∞</span>
+          <span class="stat-label">Мурчаний в час</span>
+        </div>
+        <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+          <span class="stat-number bounce">99.9%</span>
+          <span class="stat-label">Котячьего одобрения</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Research Preview -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag" data-aos="fade-up">🔬 Горячие исследованьки</div>
+        <h2 data-aos="fade-up" data-aos-delay="100">Последние открытия</h2>
+        <p data-aos="fade-up" data-aos-delay="200">
+          Наши котоучёные не дремлют (ну, только 16 часов в сутки)
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="research-card" data-aos="fade-up">
+          <div class="research-status status-active">● В процессе</div>
+          <h3>Квантовая суперпозиция кота Шрёдингера: экспериментальное подтверждение</h3>
+          <p>Наш кот Барсик одновременно сидел в коробке и не в коробке.
+             Революционное открытие или обычный вторник?</p>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 73%"></div>
+          </div>
+          <div class="progress-label">
+            <span>Прогресс</span>
+            <span>73%</span>
+          </div>
+        </div>
+
+        <div class="research-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="research-status status-complete">✓ Завершено</div>
+          <h3>Гравитационное поле бутерброда с маслом vs кот</h3>
+          <p>Что произойдёт, если привязать бутерброд маслом вверх к спине кота?
+             Вечный двигатель найден!</p>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 100%"></div>
+          </div>
+          <div class="progress-label">
+            <span>Завершено</span>
+            <span>100%</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 40px;" data-aos="fade-up">
+        <a href="research.html" class="btn btn-gradient">Все исследованьки →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 data-aos="fade-up">Хочешь помочь котячьей навуке? 🐱</h2>
+      <p data-aos="fade-up" data-aos-delay="100">
+        Каждая вкусняшка и каждое поглаживание приближает нас к великим открытиям!
+      </p>
+      <div data-aos="fade-up" data-aos-delay="200">
+        <a href="donate.html" class="btn btn-gradient">Поддержать институт 💝</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>🐱 Котячья Навука</h3>
+          <p>Институт Мурчалогии и Котофизики.
+             Исследуем мир, одну коробку за раз.
+             Основан котами, для котов, во имя котов.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="research.html">Исследованьки</a></li>
+            <li><a href="team.html">Команда</a></li>
+            <li><a href="donate.html">Поддержать</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Навуки</h4>
+          <ul>
+            <li><a href="research.html">Мурчалогия</a></li>
+            <li><a href="research.html">Котофизика</a></li>
+            <li><a href="research.html">Коробковедение</a></li>
+            <li><a href="research.html">Лазероведение</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <ul>
+            <li><a href="#">мяу@котнавука.кот</a></li>
+            <li><a href="#">+7 (495) МЯУ-МЯУ</a></li>
+            <li><a href="#">г. Котоград, ул. Мурчания, 42</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024-2026 Котячья Навука. Все права защищены лапками.</span>
+        <div class="paws">🐾🐾🐾</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

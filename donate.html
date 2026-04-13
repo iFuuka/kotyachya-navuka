@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поддержать - Котячья Навука</title>
+  <meta name="description" content="Помогите котячьей навуке продвигаться вперёд! Каждая вкусняшка на счету.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💝</text></svg>">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🐱</div>
+        <span>Котячья Навука</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="research.html">Исследованьки</a></li>
+        <li><a href="team.html">Команда</a></li>
+        <li><a href="donate.html" class="active btn btn-gradient" style="padding: 8px 22px; font-size: 0.9rem;">Поддержать 🐾</a></li>
+      </ul>
+      <button class="nav-burger" onclick="toggleMobileNav()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav-close" onclick="toggleMobileNav()">&times;</button>
+    <a href="index.html">🏠 Главная</a>
+    <a href="research.html">🔬 Исследованьки</a>
+    <a href="team.html">🐾 Команда</a>
+    <a href="donate.html">💝 Поддержать</a>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="floating-paw">🐾</div>
+    <div class="floating-paw">🐾</div>
+    <div class="floating-paw">🐾</div>
+    <div class="container">
+      <div class="hero-badge" data-aos="fade-down">💝 Поддержка навуки</div>
+      <h1 data-aos="fade-up">Помоги Котячьей Навуке!</h1>
+      <p data-aos="fade-up" data-aos-delay="100">
+        Каждая вкусняшка приближает нас к великим открытиям.
+        Поддержи наших котоучёных!
+      </p>
+    </div>
+    <div class="hero-paws" style="position: absolute; bottom: -10px; left: 0;">
+      <svg viewBox="0 0 1440 80" fill="none" preserveAspectRatio="none">
+        <path d="M0,64 C360,20 720,80 1080,40 C1260,20 1380,50 1440,35 L1440,80 L0,80 Z" fill="var(--cream)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Donation Section -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag" data-aos="fade-up">💝 Поддержка</div>
+        <h2 data-aos="fade-up" data-aos-delay="100">Помоги котячьей навуке!</h2>
+        <p data-aos="fade-up" data-aos-delay="200">Каждая вкусняшка приближает нас к великим открытиям</p>
+      </div>
+
+      <div style="display: flex; justify-content: center; margin-top: 40px;" data-aos="fade-up" data-aos-delay="300">
+        <div class="card" style="padding: 50px; max-width: 600px; width: 100%; text-align: center;">
+          <div style="font-size: 5rem; margin-bottom: 20px;">🐱💕</div>
+          <h3 style="font-size: 1.8rem; margin-bottom: 16px; color: var(--orange-dark);">Поддержи исследованьки</h3>
+          <p style="color: var(--text-light); margin-bottom: 30px; font-size: 1.05rem;">
+            Твой вклад поможет котоучёным продолжать важнейшие исследованьки в области квантовой котофизики, мурчалогии и вкусняшкологии!
+          </p>
+          <div style="display: flex; justify-content: center; margin-top: 30px;">
+            <iframe src="https://yoomoney.ru/quickpay/fundraise/button?billNumber=1H4CLIG2688.260413&" width="330" height="50" frameborder="0" allowtransparency="true" scrolling="no"></iframe>
+          </div>
+          <p style="color: var(--text-light); margin-top: 20px; font-size: 0.9rem;">
+            🐾 Безопасная оплата через ЮМани
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Where money goes -->
+  <section style="background: var(--peach-light); padding: 80px 0;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag" data-aos="fade-up">📊 Прозрачность</div>
+        <h2 data-aos="fade-up" data-aos-delay="100">Куда идут вкусняшки?</h2>
+        <p data-aos="fade-up" data-aos-delay="200">Полная котячья прозрачность расходов</p>
+      </div>
+
+      <div class="grid-2">
+        <div data-aos="fade-right">
+          <div class="features-list">
+            <div class="feature-item">
+              <div class="icon">🔬</div>
+              <div>
+                <h3 style="font-size: 1.05rem; margin-bottom: 4px;">40% — Исследованьки</h3>
+                <p style="color: var(--text-light); font-size: 0.9rem;">Оборудование, коробки для экспериментов, лазерные указки</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="icon">🐟</div>
+              <div>
+                <h3 style="font-size: 1.05rem; margin-bottom: 4px;">25% — Вкусняшки для учёных</h3>
+                <p style="color: var(--text-light); font-size: 0.9rem;">Премиум корм, паштеты, и та штука из миски соседа</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="icon">🏠</div>
+              <div>
+                <h3 style="font-size: 1.05rem; margin-bottom: 4px;">20% — Инфраструктура</h3>
+                <p style="color: var(--text-light); font-size: 0.9rem;">Когтеточки, лежанки, подоконники с видом на птиц</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="icon">📚</div>
+              <div>
+                <h3 style="font-size: 1.05rem; margin-bottom: 4px;">15% — Публикации</h3>
+                <p style="color: var(--text-light); font-size: 0.9rem;">Печать статей и их немедленное использование как лежанок</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div data-aos="fade-left">
+          <div class="card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; text-align: center;">
+            <div style="font-size: 4rem; margin-bottom: 20px;">🏆</div>
+            <h3 style="font-size: 1.5rem; margin-bottom: 16px;">Наши достижения</h3>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 10px;">
+              <div>
+                <div style="font-size: 2rem; font-weight: 800; color: var(--orange-dark); font-family: 'Comfortaa', cursive;">1,247</div>
+                <div style="font-size: 0.85rem; color: var(--text-light);">Исследований</div>
+              </div>
+              <div>
+                <div style="font-size: 2rem; font-weight: 800; color: var(--orange-dark); font-family: 'Comfortaa', cursive;">42</div>
+                <div style="font-size: 0.85rem; color: var(--text-light);">Котоучёных</div>
+              </div>
+              <div>
+                <div style="font-size: 2rem; font-weight: 800; color: var(--orange-dark); font-family: 'Comfortaa', cursive;">847</div>
+                <div style="font-size: 0.85rem; color: var(--text-light);">Спонсоров</div>
+              </div>
+              <div>
+                <div style="font-size: 2rem; font-weight: 800; color: var(--orange-dark); font-family: 'Comfortaa', cursive;">∞</div>
+                <div style="font-size: 0.85rem; color: var(--text-light);">Мурчаний</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag" data-aos="fade-up">❓ Вопросики</div>
+        <h2 data-aos="fade-up" data-aos-delay="100">Часто задаваемые мяу-просы</h2>
+      </div>
+
+      <div style="max-width: 750px; margin: 0 auto;">
+        <div class="faq-item" data-aos="fade-up">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Это настоящий научный институт?</span>
+            <span class="toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Мы настолько же настоящие, насколько кот в коробке одновременно жив и мёртв.
+               То есть — зависит от наблюдателя! Но наша любовь к котам — абсолютно реальна. 🐱</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Куда пойдут мои вкусняшки (деньги)?</span>
+            <span class="toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>На благое дело! Корм для котов, новые коробки для экспериментов,
+               лазерные указки последнего поколения, и самое главное — бесконечные
+               поглаживания наших котоучёных.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Могу ли я привести своего кота в институт?</span>
+            <span class="toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Конечно! Каждый кот — потенциальный учёный. Мы проводим вступительный тест:
+               если ваш кот помещается в коробку, он принят. Спойлер: все коты помещаются.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Почему вы называете это «навукой»?</span>
+            <span class="toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Потому что «наука» — это слишком серьёзно для котов! «Навука» — это наука,
+               но с мурчанием, лапками и обязательным дневным сном.
+               Кстати, «навука» — это «наука» по-белорусски! 🇧🇾</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Могу ли я отменить подписку?</span>
+            <span class="toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Да, в любой момент. Но предупреждаем: после отмены вас будут
+               преследовать грустные котячьи глаза. Это научно доказано.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 data-aos="fade-up">Каждое мурчание имеет значение! 💝</h2>
+      <p data-aos="fade-up" data-aos-delay="100">
+        Присоединяйся к 847 спонсорам, которые уже помогают котячьей навуке!
+      </p>
+      <div data-aos="fade-up" data-aos-delay="200">
+        <a href="#" class="btn btn-gradient" onclick="alert('Мяу! Спасибо за интерес! 🐱'); return false;">Подписаться на мурчание 🐾</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>🐱 Котячья Навука</h3>
+          <p>Институт Мурчалогии и Котофизики.
+             Исследуем мир, одну коробку за раз.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="research.html">Исследованьки</a></li>
+            <li><a href="team.html">Команда</a></li>
+            <li><a href="donate.html">Поддержать</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Навуки</h4>
+          <ul>
+            <li><a href="research.html">Мурчалогия</a></li>
+            <li><a href="research.html">Котофизика</a></li>
+            <li><a href="research.html">Коробковедение</a></li>
+            <li><a href="research.html">Лазероведение</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <ul>
+            <li><a href="#">мяу@котнавука.кот</a></li>
+            <li><a href="#">+7 (495) МЯУ-МЯУ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024-2026 Котячья Навука. Все права защищены лапками.</span>
+        <div class="paws">🐾🐾🐾</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

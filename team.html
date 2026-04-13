@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Команда - Котячья Навука</title>
+  <meta name="description" content="Познакомьтесь с нашими котоучёными - лучшими умами котячьей навуки">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🐱</div>
+        <span>Котячья Навука</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="research.html">Исследованьки</a></li>
+        <li><a href="team.html" class="active">Команда</a></li>
+        <li><a href="donate.html" class="btn btn-gradient" style="padding: 8px 22px; font-size: 0.9rem;">Поддержать 🐾</a></li>
+      </ul>
+      <button class="nav-burger" onclick="toggleMobileNav()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav-close" onclick="toggleMobileNav()">&times;</button>
+    <a href="index.html">🏠 Главная</a>
+    <a href="research.html">🔬 Исследованьки</a>
+    <a href="team.html">🐾 Команда</a>
+    <a href="donate.html">💝 Поддержать</a>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="floating-paw">🐾</div>
+    <div class="floating-paw">🐾</div>
+    <div class="floating-paw">🐾</div>
+    <div class="container">
+      <div class="hero-badge" data-aos="fade-down">🐾 Наши котоучёные</div>
+      <h1 data-aos="fade-up">Команда Института</h1>
+      <p data-aos="fade-up" data-aos-delay="100">
+        Лучшие умы котячьей навуки. Каждый спит минимум 16 часов в сутки
+        для оптимальной продуктивности.
+      </p>
+    </div>
+    <div class="hero-paws" style="position: absolute; bottom: -10px; left: 0;">
+      <svg viewBox="0 0 1440 80" fill="none" preserveAspectRatio="none">
+        <path d="M0,64 C360,20 720,80 1080,40 C1260,20 1380,50 1440,35 L1440,80 L0,80 Z" fill="var(--cream)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Leadership -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag" data-aos="fade-up">👑 Руководство</div>
+        <h2 data-aos="fade-up" data-aos-delay="100">Главные котоучёные</h2>
+        <p data-aos="fade-up" data-aos-delay="200">Те, кто направляет мурчащую длань навуки</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="team-card" data-aos="fade-up">
+          <div class="team-card-img">
+            <img src="https://cataas.com/cat?width=400&height=400&t=1" alt="Профессор Мурчальский" loading="lazy">
+          </div>
+          <div class="team-card-body">
+            <h3>Проф. Мурчальский</h3>
+            <p class="role">Ректор института</p>
+            <p>Основатель института. 15 лет опыта мурчания. Автор теории «Все коробки мои».</p>
+          </div>
+        </div>
+
+        <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="team-card-img">
+            <img src="https://cataas.com/cat?width=400&height=400&t=2" alt="Академик Шерстяной" loading="lazy">
+          </div>
+          <div class="team-card-body">
+            <h3>Акад. Шерстяной</h3>
+            <p class="role">Вице-ректор по навуке</p>
+            <p>Открыл 4-е агрегатное состояние вещества — котячье. Нобелевская мурчания в кармане.</p>
+          </div>
+        </div>
+
+        <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="team-card-img">
+            <img src="https://cataas.com/cat?width=400&height=400&t=3" alt="Доктор Усатая" loading="lazy">
+          </div>
+          <div class="team-card-body">
+            <h3>Д-р Усатая</h3>
+            <p class="role">Декан факультета мурчалогии</p>
+            <p>Ведущий мурчалог планеты. Может мурчать на 47 частотах одновременно.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Staff -->
+  <section style="background: var(--peach-light); padding: 80px 0;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag" data-aos="fade-up">🔬 Научные сотрудники</div>
+        <h2 data-aos="fade-up" data-aos-delay="100">Исследовательский состав</h2>
+        <p data-aos="fade-up" data-aos-delay="200">Каждый из них — эксперт в своей области (и в сне на клавиатуре)</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="team-card" data-aos="fade-up">
+          <div class="team-card-img">
+            <img src="https://cataas.com/cat?width=300&height=300&t=4" alt="Доктор Лапочкин" loading="lazy">
+          </div>
+          <div class="team-card-body">
+            <h3>Д-р Лапочкин</h3>
+            <p class="role">Котофизик</p>
+            <p>Специалист по квантовой суперпозиции котов.</p>
+          </div>
+        </div>
+
+        <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="team-card-img">
+            <img src="https://cataas.com/cat?width=300&height=300&t=5" alt="Доктор Хвостиков" loading="lazy">
+          </div>
+          <div class="team-card-body">
+            <h3>Д-р Хвостиков</h3>
+            <p class="role">Лазеровед</p>
+            <p>Исследует природу красной точки уже 7 лет.</p>
+          </div>
+        </div>
+
+        <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="team-card-img">
+            <img src="https://cataas.com/cat?width=300&height=300&t=6" alt="Магистр Подушечкина" loading="lazy">
+          </div>
+          <div class="team-card-body">
+            <h3>М-р Подушечкина</h3>
+            <p class="role">Коробковед</p>
+            <p>Если в институте есть коробка — она там.</p>
+          </div>
+        </div>
+
+        <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="team-card-img">
+            <img src="https://cataas.com/cat?width=300&height=300&t=7" alt="Профессор Ночная" loading="lazy">
+          </div>
+          <div class="team-card-body">
+            <h3>Проф. Ночная</h3>
+            <p class="role">Акустик</p>
+            <p>Изучает мяуканье в 3 часа ночи. Работает по ночам.</p>
+          </div>
+        </div>
+
+        <div class="team-card" data-aos="fade-up">
+          <div class="team-card-img">
+            <img src="https://cataas.com/cat?width=300&height=300&t=8" alt="Лаборант Сонливый" loading="lazy">
+          </div>
+          <div class="team-card-body">
+            <h3>Лаб. Сонливый</h3>
+            <p class="role">Сомнолог</p>
+            <p>Исследует оптимальные позы для сна. Спит 20 часов.</p>
+          </div>
+        </div>
+
+        <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="team-card-img">
+            <img src="https://cataas.com/cat?width=300&height=300&t=9" alt="Доктор Клубочкова" loading="lazy">
+          </div>
+          <div class="team-card-body">
+            <h3>Д-р Клубочкова</h3>
+            <p class="role">Термодинамик</p>
+            <p>Доказала: свёрнутый кот = максимум энтропии.</p>
+          </div>
+        </div>
+
+        <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="team-card-img">
+            <img src="https://cataas.com/cat?width=300&height=300&t=10" alt="Магистр Пушистый" loading="lazy">
+          </div>
+          <div class="team-card-body">
+            <h3>М-р Пушистый</h3>
+            <p class="role">Генетик</p>
+            <p>Расшифровывает ген наглости у рыжих котов.</p>
+          </div>
+        </div>
+
+        <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="team-card-img">
+            <img src="https://cataas.com/cat?width=300&height=300&t=11" alt="Доктор Вкусняшкин" loading="lazy">
+          </div>
+          <div class="team-card-body">
+            <h3>Д-р Вкусняшкин</h3>
+            <p class="role">Вкусняшколог</p>
+            <p>Знает 147 видов вкусняшек. Все одобрены лично.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fun Facts -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag" data-aos="fade-up">🎉 Интересные факты</div>
+        <h2 data-aos="fade-up" data-aos-delay="100">Жизнь в институте</h2>
+      </div>
+
+      <div class="grid-3">
+        <div class="card" data-aos="fade-up">
+          <div class="card-icon">😴</div>
+          <h3>Режим работы</h3>
+          <p>Наши котоучёные работают с 3:00 до 5:00 ночи (зумис-тайм), а остальное время
+             посвящают восстановительному сну — это тоже навука!</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon">🍽️</div>
+          <h3>Столовая</h3>
+          <p>В меню: паштет премиум, желе элитное, и загадочная «еда из миски соседа».
+             Последнее — самое популярное блюдо.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon">📦</div>
+          <h3>Лаборатории</h3>
+          <p>Все лаборатории оснащены коробками последнего поколения, когтеточками
+             и солнечными лучами для медитации.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 data-aos="fade-up">Хочешь присоединиться к команде? 🐱</h2>
+      <p data-aos="fade-up" data-aos-delay="100">
+        Мы ищем талантливых котов и их хозяев для совместных исследований!
+      </p>
+      <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;" data-aos="fade-up" data-aos-delay="200">
+        <a href="donate.html" class="btn btn-gradient">Поддержать институт 💝</a>
+        <a href="research.html" class="btn btn-outline">Наши исследованьки →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>🐱 Котячья Навука</h3>
+          <p>Институт Мурчалогии и Котофизики.
+             Исследуем мир, одну коробку за раз.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="research.html">Исследованьки</a></li>
+            <li><a href="team.html">Команда</a></li>
+            <li><a href="donate.html">Поддержать</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Навуки</h4>
+          <ul>
+            <li><a href="research.html">Мурчалогия</a></li>
+            <li><a href="research.html">Котофизика</a></li>
+            <li><a href="research.html">Коробковедение</a></li>
+            <li><a href="research.html">Лазероведение</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <ul>
+            <li><a href="#">мяу@котнавука.кот</a></li>
+            <li><a href="#">+7 (495) МЯУ-МЯУ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024-2026 Котячья Навука. Все права защищены лапками.</span>
+        <div class="paws">🐾🐾🐾</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
